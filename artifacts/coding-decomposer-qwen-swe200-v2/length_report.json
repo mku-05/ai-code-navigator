@@ -1,0 +1,16 @@
+{
+  "train": {
+    "record_count": 170,
+    "max_tokens": 553,
+    "mean_tokens": 326.92,
+    "p95_tokens": 435,
+    "truncated_records": 5
+  },
+  "validation": {
+    "record_count": 30,
+    "max_tokens": 491,
+    "mean_tokens": 320.83,
+    "p95_tokens": 374,
+    "truncated_records": 1
+  }
+}

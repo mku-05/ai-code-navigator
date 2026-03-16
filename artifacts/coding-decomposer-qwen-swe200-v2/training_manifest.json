@@ -1,0 +1,25 @@
+{
+  "model_name": "C:\\models\\Qwen2.5-0.5B",
+  "train_from_scratch": false,
+  "use_lora": true,
+  "profile": "fast",
+  "resolved_profile": {
+    "max_length": 448,
+    "epochs": 2.0,
+    "learning_rate": 0.0002,
+    "train_batch_size": 2,
+    "eval_batch_size": 2,
+    "gradient_accumulation_steps": 8,
+    "logging_steps": 10
+  },
+  "train_examples": 170,
+  "validation_examples": 30,
+  "early_stopping_patience": 1,
+  "early_stopping_threshold": 0.0,
+  "best_model_checkpoint": "artifacts/coding-decomposer-qwen-swe200-v2\\checkpoint-22",
+  "best_metric": 1.333666205406189,
+  "environment_report_path": "environment_report.json",
+  "length_report_path": "length_report.json",
+  "training_metrics_path": "training_metrics.json",
+  "evaluation_metrics_path": "evaluation_metrics.json"
+}

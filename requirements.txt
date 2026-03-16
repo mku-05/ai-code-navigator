@@ -1,0 +1,26 @@
+# SDI Coding Agent - Production Dependencies
+# Python 3.10+
+
+# Core ML/AI
+torch>=2.0.0
+transformers>=4.36.0
+peft>=0.8.0
+accelerate>=0.25.0
+
+# API Server
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.0.0
+
+# Code Analysis
+tree-sitter>=0.21.0
+tree-sitter-python>=0.21.0
+rank-bm25>=0.2.2
+
+# Utilities
+tqdm>=4.66.0
+datasets>=2.16.0
+
+# Optional: Production deployment
+# gunicorn>=21.2.0
+# python-dotenv>=1.0.0

@@ -1,0 +1,6 @@
+{
+  "cuda_available": true,
+  "cuda_device_count": 1,
+  "device_name": "NVIDIA RTX 2000 Ada Generation Laptop GPU",
+  "bf16_supported": true
+}
